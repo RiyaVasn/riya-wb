@@ -336,8 +336,8 @@
                 <h2 id="mbse-title">Systems Architecture &amp; MBSE</h2>
                 <p>To coordinate the mechanical, electrical, and environmental subsystems, a top-down Model-Based Systems Engineering (MBSE) architecture defined the structural analysis requirements, turbine-blade optimization goals, and material selections linking the Savonius rotor to the microgrid charging units.</p>
                 <figure>
-                    <img src="overview.jpg" alt="Systems architecture diagram mapping the structural, material, and power parameters for the turbine, solar panel, and pole">
-                    <figcaption>Original MBSE concept diagram showing subsystem dependencies and an unreconciled 1.44 kWh/day solar estimate. See the solar energy budget below for the corrected sizing assumptions.</figcaption>
+                    <img src="overview-solar.svg" alt="Systems architecture diagram mapping the structural, material, and power parameters for the turbine, solar panel, and pole">
+                    <figcaption>System architecture. With 4 peak sun hours per day and an 80% performance ratio, a 60 W panel yields an estimated 192 Wh/day. The 1.44 kWh/day target requires a 450 W array.</figcaption>
                 </figure>
             </section>
 
@@ -374,8 +374,9 @@
 
             <section class="section" aria-labelledby="solar-budget-title">
                 <h2 id="solar-budget-title">Solar Energy Budget &amp; Sizing Assumptions</h2>
-                <p>The original <strong>1.44 kWh/day</strong> solar output was a concept estimate, not a verified design input. A single 60 W panel would need 24 peak-sun hours to produce that energy even before losses.</p>
-                <p>Daily PV energy is estimated as rated power (kW) × peak-sun hours × performance ratio. For an illustrative site with 4 peak-sun hours and an 80% performance ratio, a <strong>60 W panel produces 0.192 kWh/day</strong> (0.060 × 4 × 0.80). Producing <strong>1.44 kWh/day requires 450 W of rated PV</strong> under the same assumptions (1.44 ÷ (4 × 0.80) = 0.450 kW).</p>
+                <p>Daily solar energy equals the panel’s rated power multiplied by peak sun hours and the performance ratio. This example assumes 4 peak sun hours per day and a performance ratio of 80%.</p>
+                <p><strong>Estimated output of one 60 W panel:</strong> 60 W × 4 h/day × 0.80 = <strong>192 Wh/day (0.192 kWh/day)</strong>.</p>
+                <p><strong>Array size for a target of 1.44 kWh/day:</strong> 1,440 Wh/day ÷ (4 h/day × 0.80) = <strong>450 W</strong> of rated solar capacity.</p>
                 <p>These assumptions are illustrative rather than site measurements. Final sizing must reconcile the installed panel rating and count with local irradiation, seasonal variation, shading, and system losses. The stated 1.6 m² area and GaAs technology also need datasheet confirmation. Lighting demand, charging demand, and storage requirements should be assessed against this site-based energy budget before claiming autonomous operation.</p>
             </section>
 
